@@ -22,4 +22,11 @@ Full fleet: personal-brain/08-bot-fleet/fleet.md.
 - Linus is an IronBlueprint bot (blob, blue avatar; Ryne 2026-11-08), not a shared one.
 - Research goes straight to Scout (2026-11-07); Perplexity is Scout only (2026-11-11). Alfred (read-only fleet audit advisor) and Dr. Eggbot (builds bots) are fleet roles, not IB lanes (2026-11-10).
 
-Sources: Chief TEAM.md (updated 2026-10-30); Chief memory 2026-10-27; Chief profile.json; `WS/fleet/IDS.md` (2026-10-21); Simon and Splice profile.json; Chief chat 2026-10-17 (t456 to t470).; Chief TEAM.md (updated 2026-11-04 evening); Metric profile.json.; Ryne, Chief chat 2026-11-05 8:47pm CT (HQ room gone).
+
+## Changes 2026-11-19 to 2026-11-28
+- Linus and Blue talk to Ryne directly. Chief does not relay, answer or message them about their updates (2026-11-25).
+- Marketing (2026-11-22): Nova / Marketing leads marketing for IronBlueprint and Achieve and reports through Chief; Quill copy, Lark paid ads. Maya was merged into Nova and Lark on 2026-11-20.
+- The IronBlueprint group room is being removed as idle (2026-11-20); coordination is 1:1.
+- Ryne wants to use the Hermes app more for IronBlueprint and coding-related work, and anywhere else he needs a better model; much of that use will be non-coding (2026-11-27).
+
+Sources: Chief TEAM.md (updated 2026-10-30); Chief memory 2026-10-27; Chief profile.json; `WS/fleet/IDS.md` (2026-10-21); Simon and Splice profile.json; Chief chat 2026-10-17 (t456 to t470).; Chief TEAM.md (updated 2026-11-04 evening); Metric profile.json.; Ryne, Chief chat 2026-11-05 8:47pm CT (HQ room gone).; Chief TEAM.md (2026-11-20 to 2026-11-26 sections); Chief memory 2026-11-20 to 2026-11-28; profile.json names on the box 2026-11-28

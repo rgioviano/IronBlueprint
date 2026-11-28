@@ -1,5 +1,9 @@
 # Decisions log (newest first)
 
+- 2026-11-25: Chief no longer relays, answers or messages Linus or Blue about their updates; Linus and Blue talk to Ryne in their own 1:1 chats. (Ryne, dr eggbot v2 checkup and Chief chat)
+- 2026-11-22: Nova / Marketing is the marketing lead for IronBlueprint as well as Achieve and reports through Chief; Quill (copy) and Lark (paid ads) send work through Nova. Publishing and spending still need Ryne's yes. (Ryne, Chief chat)
+- 2026-11-21: Bot-to-bot messaging cut for the $100/mo plan: only real handoffs or questions someone is waiting on. (Ryne, dr eggbot v2 chat)
+- 2026-11-20: The IronBlueprint group room is removed as idle; coordination is 1:1. Maya merged into Nova and Lark. (Ryne, dr eggbot v2 chat)
 - 2026-11-17: Numa retired; only Quo is referenced going forward (affects shared sales and writing skills mirrored here). (Ryne, Chief chat t213u, t216u)
 - 2026-11-16: Ryne asked the devs to move invite decryption to the backend, rotate the hardcoded key and secret, use PRs, and confirm production status. (Ryne in IB Slack #web-app, per Blue's outcome file)
 - 2026-11-14: Make the evaluation optional for AI programming (feature request, to be scoped with the devs). (Ryne, per Blue's outcome file)
@@ -44,4 +48,4 @@
 - Now that IB 500 hit 500 on 2026-10-29, has model training started, and is the Phase Five gate considered met?
 - Did the sign-up, invites and email fix (target 2026-10-28) ship and pass Ryne's test?
 
-Sources: Chief TEAM.md 2026-10-30; Chief memory 2026-10-27; Chief TEAM.md change log 2026-10-21; shared memory 2026-10-22; `WS/ib-launch-readiness-2026-10-19.md`; Simon profile.json; Forge (now Blue) memory profile.md and logs; Chief chat 2026-10-17.
+Sources: Chief TEAM.md 2026-10-30; Chief memory 2026-10-27; Chief TEAM.md change log 2026-10-21; shared memory 2026-10-22; `WS/ib-launch-readiness-2026-10-19.md`; Simon profile.json; Forge (now Blue) memory profile.md and logs; Chief chat 2026-10-17.; Chief TEAM.md (2026-11-20 to 2026-11-26 sections); Chief memory 2026-11-20 to 2026-11-28; profile.json names on the box 2026-11-28
